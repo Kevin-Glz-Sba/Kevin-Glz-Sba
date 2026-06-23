@@ -42,13 +42,13 @@
 
 ## 📫 Conéctate conmigo
 <p align="center">
-  <a href="mailto:keenobi02@gmail.com">
+  <a href="mailto:kevinc.glz.snba@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
-  <a href="https://www.linkedin.com/in/tuusuario/">
+  <a href="[https://www.linkedin.com/in/tuusuario/](https://www.linkedin.com/in/kevin-chayane-gonzalez-sanabria-2367aa418/)">
     <img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
-  <a href="https://www.facebook.com/tuusuario/">
+  <a href="https://www.facebook.com/share/1GcDfSKnxU/">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white">
   </a>
 </p>
